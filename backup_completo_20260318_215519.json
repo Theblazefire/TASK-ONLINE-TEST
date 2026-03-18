@@ -1,0 +1,622 @@
+{
+  "version": "1.0",
+  "exportDate": "2026-03-18T21:55:19.828170",
+  "appName": "Diario Checklist",
+  "projectCount": 7,
+  "projects": [
+    {
+      "id": "1770940873892",
+      "nome": "inglese",
+      "descrizione": "",
+      "colore": 4286141768,
+      "icona": 59122,
+      "dataCreazione": "2026-02-13T01:01:13.892254",
+      "sections": [
+        {
+          "id": "1770940912950",
+          "nome": "iniziare lezioni DVD",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": []
+        },
+        {
+          "id": "1770940932638",
+          "nome": "Manuale di grammatica",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": []
+        },
+        {
+          "id": "1770940949042",
+          "nome": "libri di lettura",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": []
+        },
+        {
+          "id": "1770940997603",
+          "nome": "FILM & SERIE",
+          "descrizione": "solo in lingua inglese con sottotitoli in inglese",
+          "icona": 61585,
+          "tasks": []
+        },
+        {
+          "id": "1773423729628",
+          "nome": "APP",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1773767675899",
+              "titolo": "duolinguo",
+              "descrizione": "",
+              "data": "2026-03-17T18:14:35.899312",
+              "status": "inCorso",
+              "subtasks": [
+                {
+                  "id": "1773767692444",
+                  "titolo": "lezione giornalira",
+                  "descrizione": "",
+                  "data": "2026-03-17T18:14:52.445005",
+                  "status": "completato",
+                  "subtasks": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1770940888996",
+      "nome": "GODOT",
+      "descrizione": "",
+      "colore": 4280391411,
+      "icona": 57718,
+      "dataCreazione": "2026-02-13T01:01:28.996035",
+      "sections": []
+    },
+    {
+      "id": "1770996875353",
+      "nome": "Libri & Fumetti",
+      "descrizione": "",
+      "colore": 4280391411,
+      "icona": 58019,
+      "dataCreazione": "2026-02-13T16:34:35.353383",
+      "sections": [
+        {
+          "id": "1770996888917",
+          "nome": "l'eroe è morto",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1770996897908",
+              "titolo": "manga 1",
+              "descrizione": "",
+              "data": "2026-02-13T16:34:57.908820",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1770996922714",
+              "titolo": "serie anime",
+              "descrizione": "su cruncirol",
+              "data": "2026-02-13T16:35:22.714450",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1770996946888",
+              "titolo": "Volume 10",
+              "descrizione": "",
+              "data": "2026-02-13T16:35:46.888084",
+              "status": "daFare",
+              "subtasks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1770999007808",
+      "nome": "C++",
+      "descrizione": "",
+      "colore": 4288423856,
+      "icona": 57718,
+      "dataCreazione": "2026-02-13T17:10:07.808558",
+      "sections": [
+        {
+          "id": "1770999033571",
+          "nome": "1 cap Manuale",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": []
+        },
+        {
+          "id": "1771853955080",
+          "nome": "ia",
+          "descrizione": "provo a studiare tramite gemini e claed e gli faccio creare note obsidian per. appunti",
+          "icona": 58873,
+          "tasks": []
+        }
+      ]
+    },
+    {
+      "id": "1770940631133",
+      "nome": "Stampa 3D",
+      "descrizione": "",
+      "colore": 4280391411,
+      "icona": 58019,
+      "dataCreazione": "2026-02-13T00:57:11.133812",
+      "sections": [
+        {
+          "id": "1770940647070",
+          "nome": "Riparazioni",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1770940665057",
+              "titolo": "comprare nuovo piatto",
+              "descrizione": "",
+              "data": "2026-02-13T00:57:45.057696",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1770940711477",
+              "titolo": "hotand",
+              "descrizione": "cambiare la copertura della testa di stampa",
+              "data": "2026-02-13T00:58:31.477019",
+              "status": "daFare",
+              "subtasks": []
+            },
+            {
+              "id": "1770940738307",
+              "titolo": "fare pratica per il cambio della testa di stampa",
+              "descrizione": "",
+              "data": "2026-02-13T00:58:58.307260",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1772071540579",
+              "titolo": "capire problema",
+              "descrizione": "",
+              "data": "2026-02-26T03:05:40.579742",
+              "status": "completato",
+              "subtasks": []
+            }
+          ]
+        },
+        {
+          "id": "1770940779133",
+          "nome": "imparare nuovi programmi",
+          "descrizione": "per realizzare modelli con dimensioni reali",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1770940788576",
+              "titolo": "fusion 360",
+              "descrizione": "",
+              "data": "2026-02-13T00:59:48.576194",
+              "status": "daFare",
+              "subtasks": []
+            },
+            {
+              "id": "1772071561483",
+              "titolo": "ONSHAPE",
+              "descrizione": "",
+              "data": "2026-02-26T03:06:01.483916",
+              "status": "inCorso",
+              "subtasks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1772467540844",
+      "nome": "elettronica e elettrotecnica",
+      "descrizione": "gli appunti farli con notaio ia + Chatgpt",
+      "colore": 4294940672,
+      "icona": 58713,
+      "dataCreazione": "2026-03-02T17:05:40.844372",
+      "sections": [
+        {
+          "id": "1772467613072",
+          "nome": "appunti",
+          "descrizione": "farli con tool ia. studiarli con eserci fatti in classe se è possibile con tutor",
+          "icona": 58245,
+          "tasks": [
+            {
+              "id": "1772467629747",
+              "titolo": "test",
+              "descrizione": "",
+              "data": "2026-03-02T17:07:09.747025",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1772467795141",
+              "titolo": "2 lezione",
+              "descrizione": "scaricare lezione. usare ia per l sbba prima con notion ia. e poi sistemarli con chatgpt",
+              "data": "2026-03-02T17:09:55.141950",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1772474268638",
+              "titolo": "studiare appunti prima lezione",
+              "descrizione": "anche se sembra poco bisogna studiare tutto e le unità di misura se avanza tempo studiare anche Forza di Columb in poi",
+              "data": "2026-03-02T18:57:48.638797",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1772699212793",
+              "titolo": "Lezione 3",
+              "descrizione": "sistemare in classe e preparare la lezione 4 e 5",
+              "data": "2026-03-05T09:26:52.793902",
+              "status": "daFare",
+              "subtasks": []
+            }
+          ]
+        },
+        {
+          "id": "1773157830786",
+          "nome": "ARGOMENTI",
+          "descrizione": "",
+          "icona": 57509,
+          "tasks": [
+            {
+              "id": "1773157874756",
+              "titolo": "potenza",
+              "descrizione": "appunti lezione 1",
+              "data": "2026-03-10T16:51:14.756020",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773157929450",
+              "titolo": "legge di Coulum",
+              "descrizione": "lezione 2",
+              "data": "2026-03-10T16:52:09.450009",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773157970400",
+              "titolo": "POTENZIALE ELETTRICO",
+              "descrizione": "lezione 3",
+              "data": "2026-03-10T16:52:50.400164",
+              "status": "completato",
+              "subtasks": [
+                {
+                  "id": "1773157986145",
+                  "titolo": "forma integrale",
+                  "descrizione": "",
+                  "data": "2026-03-10T16:53:06.145310",
+                  "status": "completato",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773157994531",
+                  "titolo": "forma differenziale",
+                  "descrizione": "",
+                  "data": "2026-03-10T16:53:14.531231",
+                  "status": "completato",
+                  "subtasks": [
+                    {
+                      "id": "1773158051551",
+                      "titolo": "gradiente",
+                      "descrizione": "",
+                      "data": "2026-03-10T16:54:11.551309",
+                      "status": "completato",
+                      "subtasks": []
+                    },
+                    {
+                      "id": "1773158062137",
+                      "titolo": "ripasso",
+                      "descrizione": "",
+                      "data": "2026-03-10T16:54:22.137332",
+                      "status": "inCorso",
+                      "subtasks": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1773158014209",
+                  "titolo": "divergenza",
+                  "descrizione": "",
+                  "data": "2026-03-10T16:53:34.209763",
+                  "status": "completato",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773158029438",
+                  "titolo": "rotore",
+                  "descrizione": "",
+                  "data": "2026-03-10T16:53:49.438469",
+                  "status": "completato",
+                  "subtasks": []
+                }
+              ]
+            },
+            {
+              "id": "1773158169052",
+              "titolo": "rotore nullo e flusso",
+              "descrizione": "lezione 3",
+              "data": "2026-03-10T16:56:09.052590",
+              "status": "daFare",
+              "subtasks": [
+                {
+                  "id": "1773158201568",
+                  "titolo": "teorema di stokes",
+                  "descrizione": "è una dimostrazione con il teorema",
+                  "data": "2026-03-10T16:56:41.568412",
+                  "status": "daFare",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773158225632",
+                  "titolo": "forma integrale del flusso",
+                  "descrizione": "",
+                  "data": "2026-03-10T16:57:05.632284",
+                  "status": "daFare",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773158235900",
+                  "titolo": "forma differenziale del flusso",
+                  "descrizione": "",
+                  "data": "2026-03-10T16:57:15.900657",
+                  "status": "daFare",
+                  "subtasks": []
+                }
+              ]
+            },
+            {
+              "id": "1773158285895",
+              "titolo": "teorema di gauss",
+              "descrizione": "lezione 4",
+              "data": "2026-03-10T16:58:05.895222",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773158311593",
+              "titolo": "teorema della divergenza",
+              "descrizione": "lezione 4",
+              "data": "2026-03-10T16:58:31.593802",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773158357527",
+              "titolo": "pozzi e sorgenti",
+              "descrizione": "lezione 4",
+              "data": "2026-03-10T16:59:17.527678",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773158389753",
+              "titolo": "corrente elettrica e densità",
+              "descrizione": "lezione 4",
+              "data": "2026-03-10T16:59:49.753259",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773158424775",
+              "titolo": "conduttori",
+              "descrizione": "lezione 4",
+              "data": "2026-03-10T17:00:24.775460",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773158447523",
+              "titolo": "campo magnetico",
+              "descrizione": "lezione 4",
+              "data": "2026-03-10T17:00:47.523062",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773419463207",
+              "titolo": "Leggi di Maxwell",
+              "descrizione": "lezione 5",
+              "data": "2026-03-13T17:31:03.207107",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773419479252",
+              "titolo": "legge di faraday-neuman-lenz",
+              "descrizione": "lezione 6",
+              "data": "2026-03-13T17:31:19.252250",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773419570428",
+              "titolo": "onde",
+              "descrizione": "",
+              "data": "2026-03-13T17:32:50.428934",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773767865315",
+              "titolo": "legge di faraday",
+              "descrizione": "fem",
+              "data": "2026-03-17T18:17:45.315700",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773767937574",
+              "titolo": "equazioni d'ambert",
+              "descrizione": "",
+              "data": "2026-03-17T18:18:57.574086",
+              "status": "completato",
+              "subtasks": []
+            },
+            {
+              "id": "1773773141961",
+              "titolo": "impedenza caratteristica del vuoto",
+              "descrizione": "",
+              "data": "2026-03-17T19:45:41.961113",
+              "status": "completato",
+              "subtasks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1772468088775",
+      "nome": "informatica",
+      "descrizione": "studiare in anticipo gli argomenti se è possibile",
+      "colore": 4278228616,
+      "icona": 58713,
+      "dataCreazione": "2026-03-02T17:14:48.775676",
+      "sections": [
+        {
+          "id": "1772468115113",
+          "nome": "info 2 esonero",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1772468142010",
+              "titolo": "chiedere gli argomenti",
+              "descrizione": "",
+              "data": "2026-03-02T17:15:42.010164",
+              "status": "inCorso",
+              "subtasks": []
+            }
+          ]
+        },
+        {
+          "id": "1772468152462",
+          "nome": "ricorsione",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1772468164682",
+              "titolo": "ripasso prima della lezione",
+              "descrizione": "",
+              "data": "2026-03-02T17:16:04.682196",
+              "status": "completato",
+              "subtasks": [
+                {
+                  "id": "1772470724253",
+                  "titolo": "ex1livello medio basso",
+                  "descrizione": "verifica ricorsivamente una tripla che \nha un numero positivo e due negativi",
+                  "data": "2026-03-02T17:58:44.253553",
+                  "status": "completato",
+                  "subtasks": []
+                },
+                {
+                  "id": "1772470766103",
+                  "titolo": "x2 livello alto",
+                  "descrizione": "verifica ricorsivamente una tripla che \nha un numero positivo e due negativi, un pari e due dispari",
+                  "data": "2026-03-02T17:59:26.103101",
+                  "status": "inCorso",
+                  "subtasks": []
+                }
+              ]
+            },
+            {
+              "id": "1773231818155",
+              "titolo": "rifare esercizi fatti in classe",
+              "descrizione": "",
+              "data": "2026-03-11T13:23:38.155399",
+              "status": "completato",
+              "subtasks": [
+                {
+                  "id": "1773231846853",
+                  "titolo": "universale",
+                  "descrizione": "con il metodo del l'indice",
+                  "data": "2026-03-11T13:24:06.853930",
+                  "status": "daFare",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773231857255",
+                  "titolo": "esistenza",
+                  "descrizione": "con il metodo del l'indice",
+                  "data": "2026-03-11T13:24:17.255452",
+                  "status": "daFare",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773231870208",
+                  "titolo": "Max and min",
+                  "descrizione": "con il metodo del l'indice",
+                  "data": "2026-03-11T13:24:30.208561",
+                  "status": "daFare",
+                  "subtasks": []
+                }
+              ]
+            },
+            {
+              "id": "1773767752441",
+              "titolo": "esercizi di ripasso",
+              "descrizione": "",
+              "data": "2026-03-17T18:15:52.441611",
+              "status": "daFare",
+              "subtasks": [
+                {
+                  "id": "1773767791325",
+                  "titolo": "tipo verifica",
+                  "descrizione": "universale o esistenziale",
+                  "data": "2026-03-17T18:16:31.325106",
+                  "status": "daFare",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773767803311",
+                  "titolo": "tipo max min",
+                  "descrizione": "",
+                  "data": "2026-03-17T18:16:43.311037",
+                  "status": "daFare",
+                  "subtasks": []
+                },
+                {
+                  "id": "1773767820823",
+                  "titolo": "tipo accumulazione",
+                  "descrizione": "",
+                  "data": "2026-03-17T18:17:00.823322",
+                  "status": "daFare",
+                  "subtasks": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1773767726677",
+          "nome": "complessità",
+          "descrizione": "",
+          "icona": 61585,
+          "tasks": [
+            {
+              "id": "1773767734012",
+              "titolo": "quiz",
+              "descrizione": "",
+              "data": "2026-03-17T18:15:34.012451",
+              "status": "completato",
+              "subtasks": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
